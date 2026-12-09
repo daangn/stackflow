@@ -329,3 +329,62 @@ test("makeCoreStore - queued event 없이 resume해도 Stack이 재개됩니다"
 
   expect(last(actions.getStack().activities)?.id).toBe("a2");
 });
+
+test.each([
+  { state: "loading", pushAge: 50, paused: false, settled: "idle" },
+  { state: "paused", pushAge: 50, paused: true, settled: "paused" },
+  { state: "idle", pushAge: 500, paused: false, settled: "idle" },
+])(
+  "makeCoreStore - restores and advances a snapshot in $state state",
+  ({ state, pushAge, paused, settled }) => {
+    jest.useFakeTimers();
+    try {
+      const now = Date.parse("2026-01-01T00:00:00Z");
+      jest.setSystemTime(now);
+      const { actions, init } = makeCoreStore({
+        initialEvents: [
+          makeEvent("Initialized", {
+            transitionDuration: 350,
+            eventDate: now - SECOND,
+          }),
+          makeEvent("ActivityRegistered", {
+            activityName: "hello",
+            eventDate: now - SECOND + 1,
+          }),
+        ],
+        plugins: [
+          () => ({
+            key: "snapshot-provider",
+            provideSnapshot: () => ({
+              $schema: "stackflow.snapshot.v1",
+              events: [
+                makeEvent("Pushed", {
+                  activityId: "a1",
+                  activityName: "hello",
+                  activityParams: {},
+                  eventDate: now - pushAge,
+                }),
+                ...(paused
+                  ? [makeEvent("Paused", { eventDate: now - 25 })]
+                  : []),
+              ],
+            }),
+          }),
+        ],
+      });
+
+      init();
+      expect(actions.getStack().globalTransitionState).toBe(state);
+      jest.advanceTimersByTime(400);
+      expect(actions.getStack().globalTransitionState).toBe(settled);
+      if (settled === "idle") {
+        expect(actions.getStack().activities[0].transitionState).toBe(
+          "enter-done",
+        );
+      }
+      expect(jest.getTimerCount()).toBe(0);
+    } finally {
+      jest.useRealTimers();
+    }
+  },
+);
