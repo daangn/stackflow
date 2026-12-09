@@ -221,25 +221,7 @@ export function makeCoreStore(options: MakeCoreStoreOptions): CoreStore {
       events.value.push(newEvent);
       setStackValue(nextStackValue);
 
-      if (currentInterval !== null) {
-        clearInterval(currentInterval);
-      }
-
-      const interval = setInterval(() => {
-        const nextStackValue = aggregate(events.value, new Date().getTime());
-
-        if (!isEqual(stack.value, nextStackValue)) {
-          setStackValue(nextStackValue);
-        }
-
-        if (nextStackValue.globalTransitionState === "idle") {
-          clearInterval(interval);
-          if (currentInterval === interval) {
-            currentInterval = null;
-          }
-        }
-      }, INTERVAL_MS);
-      currentInterval = interval;
+      restartTransitionInterval();
     },
     push: () => {},
     replace: () => {},
@@ -255,6 +237,28 @@ export function makeCoreStore(options: MakeCoreStoreOptions): CoreStore {
     const effects = produceEffects(stack.value, nextStackValue);
     stack.value = nextStackValue;
     triggerPostEffectHooks(effects, pluginInstances, actions);
+  };
+
+  const restartTransitionInterval = () => {
+    if (currentInterval !== null) {
+      clearInterval(currentInterval);
+    }
+
+    const interval = setInterval(() => {
+      const nextStackValue = aggregate(events.value, new Date().getTime());
+
+      if (!isEqual(stack.value, nextStackValue)) {
+        setStackValue(nextStackValue);
+      }
+
+      if (nextStackValue.globalTransitionState === "idle") {
+        clearInterval(interval);
+        if (currentInterval === interval) {
+          currentInterval = null;
+        }
+      }
+    }, INTERVAL_MS);
+    currentInterval = interval;
   };
 
   // Initialize action methods after actions object is fully created
@@ -276,6 +280,15 @@ export function makeCoreStore(options: MakeCoreStoreOptions): CoreStore {
           initInfo,
         });
       });
+
+      // A restored transition has no new dispatch to start its clock.
+      if (
+        initInfo.kind === "load" &&
+        stack.value.globalTransitionState === "loading" &&
+        currentInterval === null
+      ) {
+        restartTransitionInterval();
+      }
     }),
     pullEvents: () => events.value,
     subscribe(listener) {
