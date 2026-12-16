@@ -1647,7 +1647,7 @@ const RAW_RUNTIME_STATE =
           ["debug", "virtual:b26422bd59fa17e008d6bc0175738ae8cd421c0bdf97531bc9d7ba8df7eb875cf3586702fdab2ad784dd2bd788b2ef7d413cd512768add7bfe10a3e1b04e9659#npm:4.3.5"],\
           ["gensync", "npm:1.0.0-beta.2"],\
           ["json5", "npm:2.2.3"],\
-          ["semver", "npm:6.3.1"]\
+          ["semver", "npm:6.3.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -1674,7 +1674,7 @@ const RAW_RUNTIME_STATE =
           ["@babel/helper-validator-option", "npm:7.24.7"],\
           ["browserslist", "npm:4.23.1"],\
           ["lru-cache", "npm:5.1.1"],\
-          ["semver", "npm:6.3.1"]\
+          ["semver", "npm:6.3.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2559,7 +2559,7 @@ const RAW_RUNTIME_STATE =
           ["outdent", "npm:0.5.0"],\
           ["prettier", "npm:2.8.8"],\
           ["resolve-from", "npm:5.0.0"],\
-          ["semver", "npm:7.6.2"]\
+          ["semver", "npm:7.7.1"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2574,7 +2574,7 @@ const RAW_RUNTIME_STATE =
           ["@changesets/should-skip-package", "npm:0.1.2"],\
           ["@changesets/types", "npm:6.1.0"],\
           ["@manypkg/get-packages", "npm:1.1.3"],\
-          ["semver", "npm:7.6.2"]\
+          ["semver", "npm:7.7.1"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -2587,7 +2587,7 @@ const RAW_RUNTIME_STATE =
           ["@changesets/should-skip-package", "npm:0.1.2"],\
           ["@changesets/types", "npm:6.1.0"],\
           ["@manypkg/get-packages", "npm:1.1.3"],\
-          ["semver", "npm:7.6.2"]\
+          ["semver", "npm:7.7.1"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2632,7 +2632,7 @@ const RAW_RUNTIME_STATE =
           ["package-manager-detector", "npm:0.2.11"],\
           ["picocolors", "npm:1.1.0"],\
           ["resolve-from", "npm:5.0.0"],\
-          ["semver", "npm:7.6.2"],\
+          ["semver", "npm:7.7.1"],\
           ["spawndamnit", "npm:3.0.1"],\
           ["term-size", "npm:2.2.1"]\
         ],\
@@ -2673,7 +2673,7 @@ const RAW_RUNTIME_STATE =
           ["@changesets/types", "npm:6.1.0"],\
           ["@manypkg/get-packages", "npm:1.1.3"],\
           ["picocolors", "npm:1.1.0"],\
-          ["semver", "npm:7.6.2"]\
+          ["semver", "npm:7.7.1"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -5151,7 +5151,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@npmcli/fs", "npm:2.1.0"],\
           ["@gar/promisify", "npm:1.1.3"],\
-          ["semver", "npm:7.6.2"]\
+          ["semver", "npm:7.7.1"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -12704,7 +12704,7 @@ const RAW_RUNTIME_STATE =
           ["@babel/parser", "npm:7.24.7"],\
           ["@istanbuljs/schema", "npm:0.1.3"],\
           ["istanbul-lib-coverage", "npm:3.2.0"],\
-          ["semver", "npm:6.3.1"]\
+          ["semver", "npm:6.3.2"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -12716,7 +12716,7 @@ const RAW_RUNTIME_STATE =
           ["@babel/parser", "npm:7.24.7"],\
           ["@istanbuljs/schema", "npm:0.1.3"],\
           ["istanbul-lib-coverage", "npm:3.2.0"],\
-          ["semver", "npm:7.6.2"]\
+          ["semver", "npm:7.7.1"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -13278,7 +13278,7 @@ const RAW_RUNTIME_STATE =
           ["jest-util", "npm:29.7.0"],\
           ["natural-compare", "npm:1.4.0"],\
           ["pretty-format", "npm:29.7.0"],\
-          ["semver", "npm:7.6.2"]\
+          ["semver", "npm:7.7.1"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -13737,7 +13737,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/make-dir-npm-3.1.0-d1d7505142-484200020a.zip/node_modules/make-dir/",\
         "packageDependencies": [\
           ["make-dir", "npm:3.1.0"],\
-          ["semver", "npm:6.3.1"]\
+          ["semver", "npm:6.3.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -15741,7 +15741,7 @@ const RAW_RUNTIME_STATE =
           ["nopt", "npm:5.0.0"],\
           ["npmlog", "npm:6.0.2"],\
           ["rimraf", "npm:3.0.2"],\
-          ["semver", "npm:7.6.2"],\
+          ["semver", "npm:7.7.1"],\
           ["tar", "npm:6.1.11"],\
           ["which", "npm:2.0.2"]\
         ],\
@@ -17487,17 +17487,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["semver", [\
-      ["npm:6.3.1", {\
-        "packageLocation": "./.yarn/cache/semver-npm-6.3.1-bcba31fdbe-1ef3a85bd0.zip/node_modules/semver/",\
+      ["npm:6.3.2", {\
+        "packageLocation": "./.yarn/cache/semver-npm-6.3.2-7d8788dad7-57f6808743.zip/node_modules/semver/",\
         "packageDependencies": [\
-          ["semver", "npm:6.3.1"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
-      ["npm:7.6.2", {\
-        "packageLocation": "./.yarn/cache/semver-npm-7.6.2-0fec6944bb-296b17d027.zip/node_modules/semver/",\
-        "packageDependencies": [\
-          ["semver", "npm:7.6.2"]\
+          ["semver", "npm:6.3.2"]\
         ],\
         "linkType": "HARD"\
       }],\
