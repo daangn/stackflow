@@ -220,6 +220,14 @@ export class HistorySyncController {
       );
     }
 
+    // A different stack can stamp an entry into the same browser history.
+    const isRegistered = this.actions
+      .getStack()
+      .registeredActivities.some(({ name }) => name === targetState.activity.name);
+    if (!isRegistered) {
+      return;
+    }
+
     const to = targetState.ordinal;
     const movement = to - this.browserCursor;
     this.browserCursor = to;
