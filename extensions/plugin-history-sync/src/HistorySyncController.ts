@@ -1,11 +1,6 @@
 import type { Activity, ActivityStep, Stack } from "@stackflow/core";
 import { Action, type History } from "history";
-import {
-  parseState,
-  pushState,
-  readBrowserOrdinal,
-  replaceState,
-} from "./historyState";
+import { parseState, pushState, replaceState } from "./historyState";
 
 export interface ControllerActions {
   getStack: () => Stack;
@@ -74,6 +69,10 @@ function activeActivity(stack: Stack): Activity | undefined {
  */
 function entryIdentity(entry: CommittedEntry): string {
   return entry.step.id;
+}
+
+function isRegisteredActivity(stack: Stack, name: string): boolean {
+  return stack.registeredActivities.some((activity) => activity.name === name);
 }
 
 function stateIdentity(state: {
@@ -167,6 +166,11 @@ export class HistorySyncController {
     if (!browserState) {
       throw new Error("invariant: current browser entry has no ordinal");
     }
+    // Ordinals are scoped to the stack that stamped them. A different
+    // stack's current entry must not trigger a push, replace, or history.go.
+    if (!isRegisteredActivity(stack, browserState.activity.name)) {
+      return;
+    }
     const browserOrdinal = browserState.ordinal;
 
     const stackOrdinal = entries.length - 1;
@@ -205,9 +209,12 @@ export class HistorySyncController {
 
     if (this.inFlight) {
       this.inFlight = false;
-      const landed = readBrowserOrdinal(this.history);
-      if (landed !== null) {
-        this.browserCursor = landed;
+      const landed = parseState(update.location.state);
+      if (
+        landed &&
+        isRegisteredActivity(this.actions.getStack(), landed.activity.name)
+      ) {
+        this.browserCursor = landed.ordinal;
       }
       this.scheduleSync();
       return;
@@ -221,10 +228,9 @@ export class HistorySyncController {
     }
 
     // A different stack can stamp an entry into the same browser history.
-    const isRegistered = this.actions
-      .getStack()
-      .registeredActivities.some(({ name }) => name === targetState.activity.name);
-    if (!isRegistered) {
+    if (
+      !isRegisteredActivity(this.actions.getStack(), targetState.activity.name)
+    ) {
       return;
     }
 

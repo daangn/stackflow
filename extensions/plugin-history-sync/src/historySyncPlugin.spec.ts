@@ -280,7 +280,7 @@ describe("historySyncPlugin", () => {
             Home: "/home",
             Article: "/articles/:articleId",
           },
-          fallbackActivity: () => 'Home',
+          fallbackActivity: () => "Home",
         }),
       ],
     });
@@ -294,6 +294,54 @@ describe("historySyncPlugin", () => {
     expect(activeActivity(coreStore.actions.getStack())?.name).toEqual(
       "Article",
     );
+  });
+
+  test("preserves a previous stack entry when the active app navigates after Back", async () => {
+    const authHistory = createMemoryHistory({
+      initialEntries: ["/auth/team/"],
+    });
+    stackflow({
+      activityNames: ["TeamSelect"],
+      plugins: [
+        historySyncPlugin({
+          history: authHistory,
+          routes: { TeamSelect: "/auth/team/" },
+          fallbackActivity: () => "TeamSelect",
+        }),
+      ],
+    });
+    const foreign = authHistory.location;
+
+    const appHistory = createMemoryHistory({
+      initialEntries: [foreign, "/home/"],
+    });
+    const app = stackflow({
+      activityNames: ["Home", "Article"],
+      plugins: [
+        historySyncPlugin({
+          history: appHistory,
+          routes: { Home: "/home/", Article: "/articles/:articleId" },
+          fallbackActivity: () => "Home",
+        }),
+      ],
+    });
+    const appActions = makeActionsProxy({ actions: app.actions });
+
+    appHistory.back();
+    expect(appHistory.location.pathname).toBe("/auth/team/");
+
+    await appActions.push({
+      activityId: "article-42",
+      activityName: "Article",
+      activityParams: { articleId: "42" },
+    });
+    expect(activeActivity(app.actions.getStack())?.name).toBe("Article");
+    expect(appHistory.location.pathname).toBe("/auth/team/");
+    expect(appHistory.location.state).toEqual(foreign.state);
+    expect(appHistory.index).toBe(0);
+
+    appHistory.forward();
+    expect(appHistory.location.pathname).toBe("/articles/42/");
   });
 
   test("historySyncPlugin - actions.push() 후에, URL 상태가 알맞게 바뀝니다", async () => {
