@@ -157,6 +157,9 @@ const AppScreen: React.FC<AppScreenProps> = ({
             },
     transitionDuration: globalVars.computedTransitionDuration,
     hasEffect: modalPresentationStyle !== "fullScreen",
+    isEnterPending:
+      transitionState === "enter-active" &&
+      lazyTransitionState !== "enter-active",
   });
   useStyleEffectSwipeBack({
     dimRef,
