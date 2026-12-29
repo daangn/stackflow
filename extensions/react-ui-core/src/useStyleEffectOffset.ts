@@ -6,6 +6,7 @@ export function useStyleEffectOffset({
   transitionDuration,
   offsetStyles,
   hasEffect = false,
+  isEnterPending = false,
 }: {
   refs: Array<React.RefObject<any>>;
   transitionDuration: string;
@@ -14,6 +15,11 @@ export function useStyleEffectOffset({
     opacity: string;
   };
   hasEffect?: boolean;
+  /**
+   * `true` until the entering activity is rendered with its `enter-active` styles.
+   * Keeps the activities behind from moving ahead of it.
+   */
+  isEnterPending?: boolean;
 }) {
   useStyleEffect({
     styleName: "offset",
@@ -42,6 +48,10 @@ export function useStyleEffectOffset({
           switch (activityTransitionState) {
             case "enter-active":
             case "enter-done": {
+              if (isEnterPending) {
+                return noop;
+              }
+
               refs.forEach((ref) => {
                 if (!ref.current) {
                   return;
@@ -75,5 +85,6 @@ export function useStyleEffectOffset({
           }
         }
       : undefined,
+    effectDeps: [isEnterPending],
   });
 }
