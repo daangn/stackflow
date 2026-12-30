@@ -11283,7 +11283,7 @@ const RAW_RUNTIME_STATE =
           ["object-assign", "npm:4.1.1"],\
           ["promise", "npm:7.3.1"],\
           ["setimmediate", "npm:1.0.5"],\
-          ["ua-parser-js", "npm:1.0.38"]\
+          ["ua-parser-js", "npm:1.0.42"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -18555,10 +18555,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["ua-parser-js", [\
-      ["npm:1.0.38", {\
-        "packageLocation": "./.yarn/cache/ua-parser-js-npm-1.0.38-63d05d91e2-f2345e9bd0.zip/node_modules/ua-parser-js/",\
+      ["npm:1.0.42", {\
+        "packageLocation": "./.yarn/cache/ua-parser-js-npm-1.0.42-1d791765f2-ee3976bbc4.zip/node_modules/ua-parser-js/",\
         "packageDependencies": [\
-          ["ua-parser-js", "npm:1.0.38"]\
+          ["ua-parser-js", "npm:1.0.42"]\
         ],\
         "linkType": "HARD"\
       }]\
