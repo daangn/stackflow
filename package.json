@@ -47,5 +47,10 @@
     "wrangler@4.12.1": {
       "unplugged": true
     }
+  },
+  "dependencies": {
+    "@stackflow/config": "workspace:^",
+    "@stackflow/core": "workspace:^",
+    "@stackflow/react": "workspace:^"
   }
 }

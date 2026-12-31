@@ -122,7 +122,7 @@ const RAW_RUNTIME_STATE =
     ["@stackflow/plugin-sentry", ["workspace:extensions/plugin-sentry"]],\
     ["@stackflow/plugin-stack-depth-change", ["virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:extensions/plugin-stack-depth-change", "workspace:extensions/plugin-stack-depth-change"]],\
     ["@stackflow/plugin-stack-persistence", ["workspace:extensions/plugin-stack-persistence"]],\
-    ["@stackflow/react", ["virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react", "workspace:integrations/react"]],\
+    ["@stackflow/react", ["virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react", "workspace:integrations/react"]],\
     ["@stackflow/react-ui-core", ["virtual:669046a185e83900af978519e5adddf8e8f1f8fed824849248ba56cf8fcd4e4208872f27e14c3c844d3b769f42be1ba6e0aa90f12df9fa6c38a55aedee211f53#workspace:extensions/react-ui-core", "workspace:extensions/react-ui-core"]]\
   ],\
   "fallbackPool": [\
@@ -134,6 +134,9 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@biomejs/biome", "npm:2.1.4"],\
           ["@changesets/cli", "npm:2.28.1"],\
+          ["@stackflow/config", "workspace:config"],\
+          ["@stackflow/core", "workspace:core"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@types/jest", "npm:29.5.12"],\
           ["@types/node", "npm:20.14.9"],\
           ["@types/react", "npm:18.3.3"],\
@@ -4189,7 +4192,7 @@ const RAW_RUNTIME_STATE =
           ["@types/react-dom", null],\
           ["client-only", "npm:0.0.1"],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"]\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"]\
         ],\
         "packagePeers": [\
           "@types/react-dom",\
@@ -6574,7 +6577,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/plugin-history-sync", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:extensions/plugin-history-sync"],\
           ["@stackflow/plugin-renderer-basic", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:extensions/plugin-renderer-basic"],\
           ["@stackflow/plugin-stack-depth-change", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:extensions/plugin-stack-depth-change"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@types/react", "npm:18.3.3"],\
           ["@types/react-dom", "npm:18.3.0"],\
           ["@types/react-lazy-load-image-component", "npm:1.6.4"],\
@@ -6588,7 +6591,7 @@ const RAW_RUNTIME_STATE =
           ["normalize.css", "npm:8.0.1"],\
           ["random-picture", "npm:4.0.6"],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"],\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"],\
           ["react-lazy-load-image-component", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:1.6.2"],\
           ["rimraf", "npm:3.0.2"],\
           ["typescript", "patch:typescript@npm%3A5.5.3#optional!builtin<compat/typescript>::version=5.5.3&hash=379a07"],\
@@ -6618,7 +6621,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/plugin-basic-ui", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:extensions/plugin-basic-ui"],\
           ["@stackflow/plugin-history-sync", "virtual:0349e4c3e3c13e6c2c3644c139b8cc36986a13e674699ef552f832f4811603d25720461dd0f421afb36637b7bef854e2b3f31dfc5b707238429c2469f85316ac#npm:1.12.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40stackflow%2Fplugin-history-sync%2F-%2Fplugin-history-sync-1.12.0.tgz"],\
           ["@stackflow/plugin-renderer-basic", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:extensions/plugin-renderer-basic"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@types/node", "npm:22.7.5"],\
           ["@types/react", "npm:18.3.3"],\
           ["autoprefixer", "virtual:0349e4c3e3c13e6c2c3644c139b8cc36986a13e674699ef552f832f4811603d25720461dd0f421afb36637b7bef854e2b3f31dfc5b707238429c2469f85316ac#npm:10.4.20"],\
@@ -6631,7 +6634,7 @@ const RAW_RUNTIME_STATE =
           ["nextra-theme-docs", "virtual:0349e4c3e3c13e6c2c3644c139b8cc36986a13e674699ef552f832f4811603d25720461dd0f421afb36637b7bef854e2b3f31dfc5b707238429c2469f85316ac#npm:2.13.4"],\
           ["postcss", "npm:8.4.47"],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"],\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"],\
           ["react-lazy-load-image-component", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:1.6.2"],\
           ["remark", "npm:15.0.1"],\
           ["remark-gfm", "npm:4.0.1"],\
@@ -6664,7 +6667,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/config", "workspace:config"],\
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@types/react", "npm:18.3.3"],\
           ["@types/stackflow__core", null],\
           ["@types/stackflow__react", null],\
@@ -6691,7 +6694,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/config", "workspace:config"],\
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@types/react", "npm:18.3.3"],\
           ["esbuild", "npm:0.23.0"],\
           ["esbuild-plugin-file-path-extensions", "npm:2.1.3"],\
@@ -6709,6 +6712,9 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/monorepo", "workspace:."],\
           ["@biomejs/biome", "npm:2.1.4"],\
           ["@changesets/cli", "npm:2.28.1"],\
+          ["@stackflow/config", "workspace:config"],\
+          ["@stackflow/core", "workspace:core"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@types/jest", "npm:29.5.12"],\
           ["@types/node", "npm:20.14.9"],\
           ["@types/react", "npm:18.3.3"],\
@@ -6741,7 +6747,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/plugin-basic-ui", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:extensions/plugin-basic-ui"],\
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@stackflow/react-ui-core", "virtual:669046a185e83900af978519e5adddf8e8f1f8fed824849248ba56cf8fcd4e4208872f27e14c3c844d3b769f42be1ba6e0aa90f12df9fa6c38a55aedee211f53#workspace:extensions/react-ui-core"],\
           ["@types/react", "npm:18.3.3"],\
           ["@types/stackflow__core", null],\
@@ -6772,7 +6778,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/plugin-basic-ui", "workspace:extensions/plugin-basic-ui"],\
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@stackflow/react-ui-core", "virtual:669046a185e83900af978519e5adddf8e8f1f8fed824849248ba56cf8fcd4e4208872f27e14c3c844d3b769f42be1ba6e0aa90f12df9fa6c38a55aedee211f53#workspace:extensions/react-ui-core"],\
           ["@types/react", "npm:18.3.3"],\
           ["@vanilla-extract/css", "npm:1.15.3"],\
@@ -6797,18 +6803,18 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
           ["@stackflow/plugin-renderer-basic", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:extensions/plugin-renderer-basic"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@swc/core", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:1.6.6"],\
           ["@swc/jest", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:0.2.36"],\
           ["@testing-library/dom", "npm:10.4.1"],\
-          ["@testing-library/react", "virtual:983596cc6314880cdf5646ccae28a297f9a9d9cc50891bcdd6486e5d19a65321933850dc7adb791ac89d6716f7185d6397520da0ee1852df1d3f86cb026a38fc#npm:16.3.2"],\
+          ["@testing-library/react", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:16.3.2"],\
           ["@types/jest", "npm:29.5.12"],\
           ["@types/react", "npm:18.3.3"],\
           ["esbuild", "npm:0.27.3"],\
           ["jest", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:29.7.0"],\
-          ["jest-environment-jsdom", "virtual:991015ceb8acca106af7e64cf676369bf8fb98370003b1af0559fb22931c330c3a09d064107412d6cc26ef286f0afdd26340443bd43177eeda3558644ba5f206#npm:29.7.0"],\
+          ["jest-environment-jsdom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:29.7.0"],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"],\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"],\
           ["rimraf", "npm:6.1.3"],\
           ["typescript", "patch:typescript@npm%3A5.5.3#optional!builtin<compat/typescript>::version=5.5.3&hash=379a07"]\
         ],\
@@ -6855,7 +6861,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/plugin-google-analytics-4", "workspace:extensions/plugin-google-analytics-4"],\
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@types/react", "npm:18.3.3"],\
           ["esbuild", "npm:0.23.0"],\
           ["react", "npm:18.3.1"],\
@@ -6880,7 +6886,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/plugin-history-sync", "virtual:0349e4c3e3c13e6c2c3644c139b8cc36986a13e674699ef552f832f4811603d25720461dd0f421afb36637b7bef854e2b3f31dfc5b707238429c2469f85316ac#npm:1.12.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40stackflow%2Fplugin-history-sync%2F-%2Fplugin-history-sync-1.12.0.tgz"],\
           ["@stackflow/config", null],\
           ["@stackflow/core", "workspace:core"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@types/react", "npm:18.3.3"],\
           ["@types/stackflow__config", null],\
           ["@types/stackflow__core", null],\
@@ -6912,7 +6918,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
           ["@stackflow/plugin-renderer-basic", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:extensions/plugin-renderer-basic"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@swc/core", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:1.6.6"],\
           ["@swc/jest", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:0.2.36"],\
           ["@testing-library/dom", "npm:10.4.1"],\
@@ -6931,9 +6937,9 @@ const RAW_RUNTIME_STATE =
           ["graphql", "npm:16.9.0"],\
           ["history", "npm:5.3.0"],\
           ["jest", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:29.7.0"],\
-          ["jest-environment-jsdom", "virtual:991015ceb8acca106af7e64cf676369bf8fb98370003b1af0559fb22931c330c3a09d064107412d6cc26ef286f0afdd26340443bd43177eeda3558644ba5f206#npm:29.7.0"],\
+          ["jest-environment-jsdom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:29.7.0"],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"],\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"],\
           ["react-relay", "virtual:991015ceb8acca106af7e64cf676369bf8fb98370003b1af0559fb22931c330c3a09d064107412d6cc26ef286f0afdd26340443bd43177eeda3558644ba5f206#npm:17.0.0"],\
           ["react18-use", "virtual:991015ceb8acca106af7e64cf676369bf8fb98370003b1af0559fb22931c330c3a09d064107412d6cc26ef286f0afdd26340443bd43177eeda3558644ba5f206#npm:0.4.1"],\
           ["relay-compiler", "npm:17.0.0"],\
@@ -6963,7 +6969,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
           ["@stackflow/plugin-renderer-basic", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:extensions/plugin-renderer-basic"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@swc/core", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:1.6.6"],\
           ["@swc/jest", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:0.2.36"],\
           ["@testing-library/dom", "npm:10.4.1"],\
@@ -6979,9 +6985,9 @@ const RAW_RUNTIME_STATE =
           ["graphql", "npm:16.9.0"],\
           ["history", "npm:5.3.0"],\
           ["jest", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:29.7.0"],\
-          ["jest-environment-jsdom", "virtual:991015ceb8acca106af7e64cf676369bf8fb98370003b1af0559fb22931c330c3a09d064107412d6cc26ef286f0afdd26340443bd43177eeda3558644ba5f206#npm:29.7.0"],\
+          ["jest-environment-jsdom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:29.7.0"],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"],\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"],\
           ["react-relay", "virtual:991015ceb8acca106af7e64cf676369bf8fb98370003b1af0559fb22931c330c3a09d064107412d6cc26ef286f0afdd26340443bd43177eeda3558644ba5f206#npm:17.0.0"],\
           ["react18-use", "virtual:991015ceb8acca106af7e64cf676369bf8fb98370003b1af0559fb22931c330c3a09d064107412d6cc26ef286f0afdd26340443bd43177eeda3558644ba5f206#npm:0.4.1"],\
           ["relay-compiler", "npm:17.0.0"],\
@@ -7002,18 +7008,18 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
           ["@stackflow/plugin-renderer-basic", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:extensions/plugin-renderer-basic"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@swc/core", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:1.6.6"],\
           ["@swc/jest", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:0.2.36"],\
           ["@testing-library/dom", "npm:10.4.1"],\
-          ["@testing-library/react", "virtual:983596cc6314880cdf5646ccae28a297f9a9d9cc50891bcdd6486e5d19a65321933850dc7adb791ac89d6716f7185d6397520da0ee1852df1d3f86cb026a38fc#npm:16.3.2"],\
+          ["@testing-library/react", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:16.3.2"],\
           ["@types/jest", "npm:29.5.12"],\
           ["@types/react", "npm:18.3.3"],\
           ["esbuild", "npm:0.27.3"],\
           ["jest", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:29.7.0"],\
-          ["jest-environment-jsdom", "virtual:991015ceb8acca106af7e64cf676369bf8fb98370003b1af0559fb22931c330c3a09d064107412d6cc26ef286f0afdd26340443bd43177eeda3558644ba5f206#npm:29.7.0"],\
+          ["jest-environment-jsdom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:29.7.0"],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"],\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"],\
           ["rimraf", "npm:6.1.3"],\
           ["typescript", "patch:typescript@npm%3A5.5.3#optional!builtin<compat/typescript>::version=5.5.3&hash=379a07"]\
         ],\
@@ -7027,7 +7033,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/plugin-renderer-basic", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:extensions/plugin-renderer-basic"],\
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@types/react", "npm:18.3.3"],\
           ["@types/stackflow__core", null],\
           ["@types/stackflow__react", null],\
@@ -7052,7 +7058,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/plugin-renderer-basic", "workspace:extensions/plugin-renderer-basic"],\
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@types/react", "npm:18.3.3"],\
           ["esbuild", "npm:0.23.0"],\
           ["react", "npm:18.3.1"],\
@@ -7069,7 +7075,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/plugin-renderer-web", "workspace:extensions/plugin-renderer-web"],\
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@types/react", "npm:18.3.3"],\
           ["esbuild", "npm:0.23.0"],\
           ["react", "npm:18.3.1"],\
@@ -7143,19 +7149,27 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@stackflow/react", [\
-      ["virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react", {\
-        "packageLocation": "./.yarn/__virtual__/@stackflow-react-virtual-eeae00ab9c/1/integrations/react/",\
+      ["virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react", {\
+        "packageLocation": "./.yarn/__virtual__/@stackflow-react-virtual-65f12011fe/1/integrations/react/",\
         "packageDependencies": [\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@stackflow/config", "workspace:config"],\
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
+          ["@swc/core", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:1.6.6"],\
+          ["@swc/jest", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:0.2.36"],\
+          ["@testing-library/dom", "npm:10.4.1"],\
+          ["@testing-library/react", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:16.3.2"],\
+          ["@types/jest", "npm:29.5.12"],\
           ["@types/react", "npm:18.3.3"],\
           ["@types/stackflow__config", null],\
           ["@types/stackflow__core", null],\
           ["esbuild", "npm:0.23.0"],\
           ["esbuild-plugin-file-path-extensions", "npm:2.1.3"],\
+          ["jest", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:29.7.0"],\
+          ["jest-environment-jsdom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:29.7.0"],\
           ["react", "npm:18.3.1"],\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"],\
           ["react-fast-compare", "npm:3.2.2"],\
           ["rimraf", "npm:3.0.2"],\
           ["typescript", "patch:typescript@npm%3A5.5.3#optional!builtin<compat/typescript>::version=5.5.3&hash=379a07"]\
@@ -7165,8 +7179,7 @@ const RAW_RUNTIME_STATE =
           "@stackflow/core",\
           "@types/react",\
           "@types/stackflow__config",\
-          "@types/stackflow__core",\
-          "react"\
+          "@types/stackflow__core"\
         ],\
         "linkType": "SOFT"\
       }],\
@@ -7177,10 +7190,18 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/config", "workspace:config"],\
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
+          ["@swc/core", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:1.6.6"],\
+          ["@swc/jest", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:0.2.36"],\
+          ["@testing-library/dom", "npm:10.4.1"],\
+          ["@testing-library/react", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:16.3.2"],\
+          ["@types/jest", "npm:29.5.12"],\
           ["@types/react", "npm:18.3.3"],\
           ["esbuild", "npm:0.23.0"],\
           ["esbuild-plugin-file-path-extensions", "npm:2.1.3"],\
+          ["jest", "virtual:b327d7e228fba669b88a8bb23bcf526374e46fa67e617b1e6848e8a205357fee5ce94b47c49b5a570fd9e8a44fa218a13cd00e2eca327c99114cbd21d72ecf9c#npm:29.7.0"],\
+          ["jest-environment-jsdom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:29.7.0"],\
           ["react", "npm:18.3.1"],\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"],\
           ["react-fast-compare", "npm:3.2.2"],\
           ["rimraf", "npm:3.0.2"],\
           ["typescript", "patch:typescript@npm%3A5.5.3#optional!builtin<compat/typescript>::version=5.5.3&hash=379a07"]\
@@ -7195,7 +7216,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/react-ui-core", "virtual:669046a185e83900af978519e5adddf8e8f1f8fed824849248ba56cf8fcd4e4208872f27e14c3c844d3b769f42be1ba6e0aa90f12df9fa6c38a55aedee211f53#workspace:extensions/react-ui-core"],\
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@types/react", "npm:18.3.3"],\
           ["@types/stackflow__core", null],\
           ["@types/stackflow__react", null],\
@@ -7220,7 +7241,7 @@ const RAW_RUNTIME_STATE =
           ["@stackflow/react-ui-core", "workspace:extensions/react-ui-core"],\
           ["@stackflow/core", "workspace:core"],\
           ["@stackflow/esbuild-config", "workspace:packages/esbuild-config"],\
-          ["@stackflow/react", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#workspace:integrations/react"],\
+          ["@stackflow/react", "virtual:67362319b8693cbfe1e7dd231502c074547b807c974cbedb563094fa4ccfc3939938de6653f69b72eba4d4e06c2c261d613411e29fb55dae23e6e4b59b033992#workspace:integrations/react"],\
           ["@types/react", "npm:18.3.3"],\
           ["esbuild", "npm:0.23.0"],\
           ["react", "npm:18.3.1"],\
@@ -7425,7 +7446,7 @@ const RAW_RUNTIME_STATE =
           ["@types/react", "npm:18.3.3"],\
           ["@types/react-dom", null],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"]\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"]\
         ],\
         "packagePeers": [\
           "@types/react-dom",\
@@ -7470,17 +7491,17 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:983596cc6314880cdf5646ccae28a297f9a9d9cc50891bcdd6486e5d19a65321933850dc7adb791ac89d6716f7185d6397520da0ee1852df1d3f86cb026a38fc#npm:16.3.2", {\
-        "packageLocation": "./.yarn/__virtual__/@testing-library-react-virtual-f767e7b05a/0/cache/@testing-library-react-npm-16.3.2-67b0b894c8-0ca88c6f67.zip/node_modules/@testing-library/react/",\
+      ["virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:16.3.2", {\
+        "packageLocation": "./.yarn/__virtual__/@testing-library-react-virtual-593c4f33bf/0/cache/@testing-library-react-npm-16.3.2-67b0b894c8-0ca88c6f67.zip/node_modules/@testing-library/react/",\
         "packageDependencies": [\
-          ["@testing-library/react", "virtual:983596cc6314880cdf5646ccae28a297f9a9d9cc50891bcdd6486e5d19a65321933850dc7adb791ac89d6716f7185d6397520da0ee1852df1d3f86cb026a38fc#npm:16.3.2"],\
+          ["@testing-library/react", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:16.3.2"],\
           ["@babel/runtime", "npm:7.25.0"],\
           ["@testing-library/dom", "npm:10.4.1"],\
           ["@types/react", "npm:18.3.3"],\
           ["@types/react-dom", null],\
           ["@types/testing-library__dom", null],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"]\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"]\
         ],\
         "packagePeers": [\
           "@testing-library/dom",\
@@ -7502,7 +7523,7 @@ const RAW_RUNTIME_STATE =
           ["@types/react-dom", "npm:18.3.0"],\
           ["@types/testing-library__dom", null],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"]\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"]\
         ],\
         "packagePeers": [\
           "@testing-library/dom",\
@@ -13012,10 +13033,10 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:991015ceb8acca106af7e64cf676369bf8fb98370003b1af0559fb22931c330c3a09d064107412d6cc26ef286f0afdd26340443bd43177eeda3558644ba5f206#npm:29.7.0", {\
-        "packageLocation": "./.yarn/__virtual__/jest-environment-jsdom-virtual-d73fb547c8/0/cache/jest-environment-jsdom-npm-29.7.0-0b72dd0e0b-23bbfc9bca.zip/node_modules/jest-environment-jsdom/",\
+      ["virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:29.7.0", {\
+        "packageLocation": "./.yarn/__virtual__/jest-environment-jsdom-virtual-2863e06b05/0/cache/jest-environment-jsdom-npm-29.7.0-0b72dd0e0b-23bbfc9bca.zip/node_modules/jest-environment-jsdom/",\
         "packageDependencies": [\
-          ["jest-environment-jsdom", "virtual:991015ceb8acca106af7e64cf676369bf8fb98370003b1af0559fb22931c330c3a09d064107412d6cc26ef286f0afdd26340443bd43177eeda3558644ba5f206#npm:29.7.0"],\
+          ["jest-environment-jsdom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:29.7.0"],\
           ["@jest/environment", "npm:29.7.0"],\
           ["@jest/fake-timers", "npm:29.7.0"],\
           ["@jest/types", "npm:29.6.3"],\
@@ -13025,7 +13046,7 @@ const RAW_RUNTIME_STATE =
           ["canvas", null],\
           ["jest-mock", "npm:29.7.0"],\
           ["jest-util", "npm:29.7.0"],\
-          ["jsdom", "virtual:d73fb547c83cd373e54051241006dd5111f3929c35082fa12022d7454abb68ba65a5b3d1da439c25f6e074dab2bfdfd7fe108f112eb53571cb23e5b6dfd39eb0#npm:20.0.3"]\
+          ["jsdom", "virtual:2863e06b055cab6bf652d985c2484704d5bef1cc7a5becba17edf0ef83d5c216dc3866c2df639953c8f5cab1f8001ad235f5e418e595fc0f45f70a37ee311710#npm:20.0.3"]\
         ],\
         "packagePeers": [\
           "@types/canvas",\
@@ -13388,10 +13409,10 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:d73fb547c83cd373e54051241006dd5111f3929c35082fa12022d7454abb68ba65a5b3d1da439c25f6e074dab2bfdfd7fe108f112eb53571cb23e5b6dfd39eb0#npm:20.0.3", {\
-        "packageLocation": "./.yarn/__virtual__/jsdom-virtual-0438050dbf/0/cache/jsdom-npm-20.0.3-906a2f7005-a4cdcff5b0.zip/node_modules/jsdom/",\
+      ["virtual:2863e06b055cab6bf652d985c2484704d5bef1cc7a5becba17edf0ef83d5c216dc3866c2df639953c8f5cab1f8001ad235f5e418e595fc0f45f70a37ee311710#npm:20.0.3", {\
+        "packageLocation": "./.yarn/__virtual__/jsdom-virtual-4033a8306b/0/cache/jsdom-npm-20.0.3-906a2f7005-a4cdcff5b0.zip/node_modules/jsdom/",\
         "packageDependencies": [\
-          ["jsdom", "virtual:d73fb547c83cd373e54051241006dd5111f3929c35082fa12022d7454abb68ba65a5b3d1da439c25f6e074dab2bfdfd7fe108f112eb53571cb23e5b6dfd39eb0#npm:20.0.3"],\
+          ["jsdom", "virtual:2863e06b055cab6bf652d985c2484704d5bef1cc7a5becba17edf0ef83d5c216dc3866c2df639953c8f5cab1f8001ad235f5e418e595fc0f45f70a37ee311710#npm:20.0.3"],\
           ["@types/canvas", null],\
           ["abab", "npm:2.0.6"],\
           ["acorn", "npm:8.16.0"],\
@@ -13418,7 +13439,7 @@ const RAW_RUNTIME_STATE =
           ["whatwg-encoding", "npm:2.0.0"],\
           ["whatwg-mimetype", "npm:3.0.0"],\
           ["whatwg-url", "npm:11.0.0"],\
-          ["ws", "virtual:0438050dbf5ed1c2c6d4f1cdc7bf2ebf7d6d9e79021718a789406c9fd2099a8bd4116fcb07828b27c3c9ecfcdbdaeabf767186e6d032791bcca61f3edb6a5d9e#npm:8.19.0"],\
+          ["ws", "virtual:4033a8306b91a31ef19f3c28ab2e252a3a9bdb93f1515b15f122ce5f56be1b4e930a9a85e9911af158703339c88f12b3da338132112a2886421dc4ab5351ee58#npm:8.19.0"],\
           ["xml-name-validator", "npm:4.0.0"]\
         ],\
         "packagePeers": [\
@@ -15494,7 +15515,7 @@ const RAW_RUNTIME_STATE =
           ["graceful-fs", "npm:4.2.11"],\
           ["postcss", "npm:8.4.31"],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"],\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"],\
           ["sass", null],\
           ["styled-jsx", "virtual:3bb900bfbdcab60b7cda3261bf4a5f2a5b90deaac0ee74b596813055d2fd538d3493fd3c06719399a845b2ecbd9abf18e82e841300144c33dab70b9c083ccabe#npm:5.1.1"]\
         ],\
@@ -15530,7 +15551,7 @@ const RAW_RUNTIME_STATE =
           ["@types/react", "npm:18.3.3"],\
           ["@types/react-dom", null],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"],\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"],\
           ["vfile", "npm:5.3.7"],\
           ["vfile-matter", "npm:3.0.1"]\
         ],\
@@ -15560,7 +15581,7 @@ const RAW_RUNTIME_STATE =
           ["@types/react-dom", null],\
           ["next", "virtual:0349e4c3e3c13e6c2c3644c139b8cc36986a13e674699ef552f832f4811603d25720461dd0f421afb36637b7bef854e2b3f31dfc5b707238429c2469f85316ac#npm:14.2.4"],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"]\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"]\
         ],\
         "packagePeers": [\
           "@types/next",\
@@ -15590,7 +15611,7 @@ const RAW_RUNTIME_STATE =
           ["@types/react-dom", null],\
           ["next", "virtual:0349e4c3e3c13e6c2c3644c139b8cc36986a13e674699ef552f832f4811603d25720461dd0f421afb36637b7bef854e2b3f31dfc5b707238429c2469f85316ac#npm:14.2.4"],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"]\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"]\
         ],\
         "packagePeers": [\
           "@types/next",\
@@ -15634,7 +15655,7 @@ const RAW_RUNTIME_STATE =
           ["next-mdx-remote", "virtual:c66d995444893f59591f9fdf32bcb6d7443fab6368798576b65e2fd7769138a25a057a454cd80c22f3dc140394e88d707d3f6e5bee5a65a2aa59ba9e6e43f309#npm:4.4.1"],\
           ["p-limit", "npm:3.1.0"],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"],\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"],\
           ["rehype-katex", "npm:7.0.0"],\
           ["rehype-pretty-code", "virtual:c66d995444893f59591f9fdf32bcb6d7443fab6368798576b65e2fd7769138a25a057a454cd80c22f3dc140394e88d707d3f6e5bee5a65a2aa59ba9e6e43f309#npm:0.9.11"],\
           ["rehype-raw", "npm:7.0.0"],\
@@ -15689,7 +15710,7 @@ const RAW_RUNTIME_STATE =
           ["next-themes", "virtual:31bda37fdd3727eeeb1eab610f8e745af6d6a329f1418d8b25a6cbf2863df151e17023ac847c10175e57be4f459137fc974a1bb690b654782e4d326bab6b43e2#npm:0.2.1"],\
           ["nextra", "virtual:0349e4c3e3c13e6c2c3644c139b8cc36986a13e674699ef552f832f4811603d25720461dd0f421afb36637b7bef854e2b3f31dfc5b707238429c2469f85316ac#npm:2.13.4"],\
           ["react", "npm:18.3.1"],\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"],\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"],\
           ["scroll-into-view-if-needed", "npm:3.1.0"],\
           ["zod", "npm:3.23.8"]\
         ],\
@@ -16816,10 +16837,10 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1", {\
-        "packageLocation": "./.yarn/__virtual__/react-dom-virtual-89d19890c3/0/cache/react-dom-npm-18.3.1-a805663f38-3f4b73a3aa.zip/node_modules/react-dom/",\
+      ["virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1", {\
+        "packageLocation": "./.yarn/__virtual__/react-dom-virtual-1987370b82/0/cache/react-dom-npm-18.3.1-a805663f38-3f4b73a3aa.zip/node_modules/react-dom/",\
         "packageDependencies": [\
-          ["react-dom", "virtual:413bca98ff76262f6f1f73762ccc4b7edee04a5da42f3d6b9ed2cb2d6dbc397b2094da59b50f6e828091c88e7b5f86990feff596c43f0eb50a58fc42aae64a20#npm:18.3.1"],\
+          ["react-dom", "virtual:65f12011fe4b92b7702ecb909b67e23d19ab54a667c33863e2fbdf9152c5fd88038a80aaaf43d5823e82b10d8e6e0d2bc2f6346e34c1025e0c2f0d130e9893c7#npm:18.3.1"],\
           ["@types/react", "npm:18.3.3"],\
           ["loose-envify", "npm:1.4.0"],\
           ["react", "npm:18.3.1"],\
@@ -19439,10 +19460,10 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:0438050dbf5ed1c2c6d4f1cdc7bf2ebf7d6d9e79021718a789406c9fd2099a8bd4116fcb07828b27c3c9ecfcdbdaeabf767186e6d032791bcca61f3edb6a5d9e#npm:8.19.0", {\
-        "packageLocation": "./.yarn/__virtual__/ws-virtual-eaabac7ea7/0/cache/ws-npm-8.19.0-c967c046a5-26e4901e93.zip/node_modules/ws/",\
+      ["virtual:4033a8306b91a31ef19f3c28ab2e252a3a9bdb93f1515b15f122ce5f56be1b4e930a9a85e9911af158703339c88f12b3da338132112a2886421dc4ab5351ee58#npm:8.19.0", {\
+        "packageLocation": "./.yarn/__virtual__/ws-virtual-59d7920497/0/cache/ws-npm-8.19.0-c967c046a5-26e4901e93.zip/node_modules/ws/",\
         "packageDependencies": [\
-          ["ws", "virtual:0438050dbf5ed1c2c6d4f1cdc7bf2ebf7d6d9e79021718a789406c9fd2099a8bd4116fcb07828b27c3c9ecfcdbdaeabf767186e6d032791bcca61f3edb6a5d9e#npm:8.19.0"],\
+          ["ws", "virtual:4033a8306b91a31ef19f3c28ab2e252a3a9bdb93f1515b15f122ce5f56be1b4e930a9a85e9911af158703339c88f12b3da338132112a2886421dc4ab5351ee58#npm:8.19.0"],\
           ["@types/bufferutil", null],\
           ["@types/utf-8-validate", null],\
           ["bufferutil", null],\
