@@ -1,16 +1,18 @@
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
 import compare from "react-fast-compare";
 
+/**
+ * Returns a stable reference to `next` by deep equality.
+ * Updates the cached reference synchronously during render so that concurrent
+ * re-renders (React 18 Strict Mode, interrupted renders) always see the latest
+ * cached value instead of a stale one left by a deferred `useEffect`.
+ */
 export function useMemoDeep<T>(next: T) {
-  const previousRef = useRef(next);
-  const previous = previousRef.current;
-  const isEqual = compare(previous, next);
+  const previousRef = useRef<T>(next);
 
-  useEffect(() => {
-    if (!isEqual) {
-      previousRef.current = next;
-    }
-  }, [next]);
+  if (!compare(previousRef.current, next)) {
+    previousRef.current = next;
+  }
 
-  return isEqual ? previous : next;
+  return previousRef.current;
 }
